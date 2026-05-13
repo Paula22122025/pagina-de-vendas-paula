@@ -114,3 +114,10 @@ dist-ssr/
 
 # Production
 build/
+
+# Local/Utility
+.agents/
+old/
+publish.ps1
+publish.sh
+screen.png
